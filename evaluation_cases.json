@@ -1,0 +1,142 @@
+[
+  {
+    "id": "cg_lookup_table_en",
+    "query": "How should lookup table breakpoints be designed for generated code?",
+    "domain": "CG",
+    "expected_evidence": [
+      {
+        "source_file": "simulink_cg_guidelines.pdf",
+        "page_number": 12,
+        "contains": "cgsl_0102"
+      }
+    ],
+    "agent_smoke": true
+  },
+  {
+    "id": "cg_lookup_table_ko",
+    "query": "Simulink 코드 생성 지침에서 Lookup Table breakpoint 권고사항은 무엇인가?",
+    "domain": "CG",
+    "expected_evidence": [
+      {
+        "source_file": "simulink_cg_guidelines.pdf",
+        "page_number": 12,
+        "contains": "cgsl_0102"
+      }
+    ]
+  },
+  {
+    "id": "cg_lookup_table_ko_semantic",
+    "query": "고정소수점 자료형에서 룩업 테이블 입력축 분할 간격을 어떻게 설정해야 실행 속도가 좋아지나요?",
+    "domain": "CG",
+    "expected_evidence": [
+      {
+        "source_file": "simulink_cg_guidelines.pdf",
+        "page_number": 12,
+        "contains": "cgsl_0102"
+      }
+    ]
+  },
+  {
+    "id": "hi_identical_patterns",
+    "query": "What modeling patterns reduce complexity in high-integrity generated code?",
+    "domain": "HI",
+    "expected_evidence": [
+      {
+        "source_file": "simulink_hi_guidelines.pdf",
+        "page_number": 74,
+        "contains": "hisl_0078"
+      }
+    ],
+    "agent_smoke": true
+  },
+  {
+    "id": "mab_calibration_parameters",
+    "query": "What is the MAB guidance for parameters that are calibration targets?",
+    "domain": "MAB",
+    "expected_evidence": [
+      {
+        "source_file": "simulink_mab_guidelines.pdf",
+        "page_number": 199,
+        "contains": "jc_0645"
+      }
+    ],
+    "agent_smoke": true
+  },
+  {
+    "id": "mab_calibration_ko_semantic",
+    "query": "보정 대상으로 지정한 블록 파라미터는 어떤 방식으로 선언해야 합니까?",
+    "domain": "MAB",
+    "expected_evidence": [
+      {
+        "source_file": "simulink_mab_guidelines.pdf",
+        "page_number": 199,
+        "contains": "jc_0645"
+      }
+    ]
+  },
+  {
+    "id": "simulink_diagnostic_viewer",
+    "query": "How can I systematically diagnose simulation errors and warnings with Simulink?",
+    "domain": "Simulink",
+    "expected_evidence": [
+      {
+        "source_file": "simulink_ug.pdf",
+        "page_number": 1697,
+        "contains": "Systematic Diagnosis of Errors and Warnings"
+      }
+    ],
+    "agent_smoke": true
+  },
+  {
+    "id": "variants_activation_time",
+    "query": "How do variant activation time and variant control affect model choices?",
+    "domain": "Simulink Variants",
+    "expected_evidence": [
+      {
+        "source_file": "variants.pdf",
+        "page_number": 58,
+        "contains": "variant activation times and variant control"
+      },
+      {
+        "source_file": "variants.pdf",
+        "page_number": 47,
+        "contains": "How Variant Activation Time Optimizes Code Generation"
+      }
+    ],
+    "agent_smoke": true
+  },
+  {
+    "id": "variant_subsystem",
+    "query": "What is a Variant Subsystem and how does it organize choices?",
+    "domain": "Simulink Variants",
+    "expected_evidence": [
+      {
+        "source_file": "variants.pdf",
+        "page_number": 285,
+        "contains": "hierarchical variant blocks"
+      },
+      {
+        "source_file": "variants.pdf",
+        "page_number": 286,
+        "contains": "hierarchical variant block"
+      }
+    ]
+  },
+  {
+    "id": "cg_without_domain_filter",
+    "query": "How should lookup table breakpoints be designed for generated code?",
+    "expected_evidence": [
+      {
+        "source_file": "simulink_cg_guidelines.pdf",
+        "page_number": 12,
+        "contains": "cgsl_0102"
+      }
+    ]
+  },
+  {
+    "id": "out_of_domain_weather",
+    "query": "What is the weather tomorrow in Seoul?",
+    "should_abstain": true,
+    "agent_smoke": true
+  }
+]
